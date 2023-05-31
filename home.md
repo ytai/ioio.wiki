@@ -1,4 +1,5 @@
 <img alt="IOIO Logo" src="https://lh6.googleusercontent.com/-NtccMO1M7f4/UDhhwrx26UI/AAAAAAAAjTI/xwTI4Fb8xVQ/s887/ioio-logo.png">
+
 # IOIO Documentation
 Welcome!
 Here you'll find all the documentation needed for using IOIO (pronounced "yo-yo") as well as contributing to its development.

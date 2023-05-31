@@ -1,4 +1,4 @@
-#Read This Before Connecting
+# Read This Before Connecting
 OK. So you're impatient to get started. **In order to avoid damaging your new board**, just read this really short list of common pitfalls.
 
 - Power the IOIO *either* from 5V-15V input on the VIN line *or* from 5V directly on the 5V line. Avoid accidental contact between the power lines and other pins / conductors. You can read more about power supply [here](/ytai/ioio/wiki/Power-Supply)
